@@ -1,7 +1,5 @@
 # Code Insights CLI (MVP)
 
-A simple terminal-based CLI that analyzes a codebase (folder or ZIP), computes
-basic metrics, runs a simple impact score, and generates an AI-style summary.
 
 ## Setup
 
